@@ -1,4 +1,4 @@
-<img width="906" height="307" alt="3" src="https://github.com/user-attachments/assets/23de6684-c00f-4037-b7ee-43b936330606" />
+![Kindling Age](https://github.com/user-attachments/assets/23de6684-c00f-4037-b7ee-43b936330606)
 
 Energy generation is the foundation of Solareum's powered machinery. Lux is a renewable form of energy that can be generated, distributed, stored and consumed by technological infrastructure.
 
