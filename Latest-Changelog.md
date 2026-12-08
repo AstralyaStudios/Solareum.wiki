@@ -1,0 +1,6 @@
+- Added support for Minecraft 1.20.1 on Fabric and Forge.
+- Added the **Solar Journal**, an optional Patchouli guidebook covering Solareum's progression, machinery, and Lux energy system.
+- Updated the Wrench crafting recipe.
+- Simplified item tooltips, retaining only expandable Shift tooltips where applicable.
+- Improved Hand-Crank Press rendering, allowing mixed ingredients to stack vertically while retaining their original size.
+- Fixed the Solar Journal displaying an untranslated tooltip.
